@@ -7,7 +7,7 @@ A student checks if they can get a seat on the school trip bus, and their parent
 ## How to use it
 
 1. Find how many seats are already booked and how many days are left before the trip.
-2. Put these two numbers into `can_book` in `rules.py`.
+2. Put these two numbers into `can_book` in `rules.py`. Example: `can_book(44, 10)` gives "booked".
 3. Read the answer: "booked", "waiting_list" or "closed".
 
 ## How to add a change
