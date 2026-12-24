@@ -20,7 +20,7 @@ SPECIAL_CASES = [
     (True, 5, "confirmed"),  # example: consent given
 (False, 47, "held"),  # TC3    # add TC3 and TC4 here, one per line
 ]
-
+(False, 48, "cancelled"),  # TC4
 
 # Don't change anything below this line.
 
