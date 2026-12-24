@@ -20,8 +20,10 @@ SPECIAL_CASES = [
     (True, 5, "confirmed"),  # example: consent given
 
 # Don't change anything below this line.
-
-
+(False, 47, "held"),  # TC3
+    (False, 48, "cancelled"),  # TC4
+]
+#Add TC3 and TC4 back with the closing bracket
 @pytest.mark.parametrize("booked_seats, days_before_trip, expected", LIMIT_CASES)
 def test_limits(booked_seats: int, days_before_trip: int, expected: str) -> None:
     # Arrange: the values come from one line in the list above
